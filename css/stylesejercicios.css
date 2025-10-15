@@ -1,0 +1,67 @@
+.ejercicio {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.paleta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.swatch {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius);
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s;
+}
+
+.swatch:hover {
+  transform: scale(1.05);
+}
+
+#todo-input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  width: 70%;
+  margin-right: 0.5rem;
+}
+
+#lista-tareas {
+  list-style: none;
+  margin-top: 1rem;
+  padding: 0;
+}
+
+#lista-tareas li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--secondary);
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius);
+  margin-bottom: 0.4rem;
+}
+
+#mensaje-cargando {
+  color: var(--primary);
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+#resultado-api img {
+  max-width: 200px;
+  border-radius: var(--radius);
+  margin-top: 0.5rem;
+}
